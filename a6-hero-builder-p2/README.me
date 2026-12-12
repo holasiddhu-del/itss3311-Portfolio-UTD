@@ -1,1 +1,18 @@
+# A6: Hero Builder Part 2 (Validation & File Persistence)
 
+This script builds on the Hero Builder toolkit by adding input validation and file saving. It uses regular expressions (`re.fullmatch`) to make sure the hero ID has three letters followed by three digits (like `ZAR123`) and that the email follows a standard format, re-prompting until both are valid. Once the inputs pass, it writes the hero's details to `saved_hero.txt` and checks for an existing save file whenever the program starts.
+
+How to Run It
+1. Make sure Python 3 is installed.
+2. Open your terminal in this folder and run:
+
+3. Enter a hero name, role, valid ID, and email to save your character, then use the menu to roll damage or check level-ups.
+
+ Output
+[A6 Hero Builder Part 2 Screenshot](screenshot.a6.png)
+
+Career Map Discussion: How do companies manage data quality at scale inside a cloud data warehouse like Snowflake?
+Companies protect data quality at scale by checking formats and rules before new records are allowed into their main tables. Just like my script uses regex to block bad IDs and emails before saving them to a text file, data teams use tools like dbt and Snowflake constraints to catch formatting errors during ingestion. Stopping messy data up front saves analysts from having to clean broken records later and keeps company reports reliable.
+
+Honesty Note
+I wrote the core functions and program logic for ITSS 3311. I used an AI assistant to help debug indentation issues, variable scope, and test the regex patterns for the hero ID and email checks.
