@@ -1,1 +1,18 @@
+# A7: Hero Builder Part 3 
 
+This program updates the Hero Builder battle simulator so it won't crash on bad input or missing files, and includes a small set of unit tests. It uses `try/except` blocks and `ValueError` checks to catch out of range inputs, handles 0 rounds battles without dividing by zero, and falls back to a default guest hero if `hero.txt` is missing or damaged. At startupruns `assert` checks on edge cases like zero-round averages and XP level-up thresholds before the battle begins.
+
+How to Run 
+1. Make sure Python 3 is installed.
+2. Open your terminal in this folder and run:
+
+3. Check that All tests passed prints at the top, then enter a level (1–20) and number of rounds (0 or more) to run the battle report.
+
+ Output
+[A7 Hero Builder Part 3 Screenshot](screenshot.a7.png)
+
+ Career Map Discussion: 
+You should raise an exception for outside problems you expect at runtime—like a user typing letters instead of a number or a save file missing from the folder—so the program can catch it and recover without crashing. Assertions are meant for catching your own coding bugs during development, such as making sure a damage calculation never passes a negative number into an average function. In real apps like an online checkout, exceptions keep the site working when a user enters bad info, while assertions in unit tests catch broken logic before new code goes live.
+
+Honesty Note
+I wrote the battle logic, functions, and debugging fixes for ITSS 3311. As mentioned in my script header, I used an AI assistant to help with `try/except/finally` syntax and structuring the `assert` tests.
